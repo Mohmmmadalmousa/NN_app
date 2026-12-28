@@ -2,9 +2,10 @@ import os
 from tensorflow.keras.preprocessing.image import ImageDataGenerator
 from network import build_cnn
 
-# Change these two paths to where your dataset is. Use / and not \
-TRAIN_DIR = "C:/Users/mohmm/Downloads/data/training_set/training_set"
-TEST_DIR = "C:/Users/mohmm/Downloads/data/test_set/test_set"
+
+PROJECT_DIR = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+TRAIN_DIR = os.path.join(PROJECT_DIR, "data", "training_set", "training_set")
+TEST_DIR = os.path.join(PROJECT_DIR, "data", "test_set", "test_set")
 
 IMG_SIZE = (128, 128)
 BATCH_SIZE = 32
